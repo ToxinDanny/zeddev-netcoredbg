@@ -1,0 +1,8 @@
+[extension]
+name = "zeddev-netcoredbg"
+version = "0.1.0"
+authors = ["ToxinDanny"]
+description = "Debug adapter for .NET using NetCoreDbg"
+
+[debug_adapters.netcoredbg]
+schema_path = "debug_adapter_schema/netcoredbg.json"

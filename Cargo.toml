@@ -1,0 +1,25 @@
+[package]
+name = "zeddev-netcoredbg"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+rust-version = "1.70"
+authors = ["daniele.tulli93@gmail.com"]
+description = "Adapter for netcoredbg in Zed (v0.209.6, Windows)"
+repository = "https://github.com/ToxinDanny/zeddev-netcoredbg"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = { path = "C:/Users/daniele.tulli/source/tools/zed/crates/extension_api" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+
+[package.metadata]
+build-target = "x86_64-pc-windows-msvc"
